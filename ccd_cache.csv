@@ -1,0 +1,417 @@
+fips,state,year,grade,enrollment
+1,Alabama,2010,2,54724
+1,Alabama,2010,3,55184
+1,Alabama,2010,4,56912
+1,Alabama,2010,5,57683
+1,Alabama,2011,2,55291
+1,Alabama,2011,3,54876
+1,Alabama,2011,4,55216
+1,Alabama,2011,5,56698
+1,Alabama,2012,2,56361
+1,Alabama,2012,3,55868
+1,Alabama,2012,4,55859
+1,Alabama,2012,5,56523
+1,Alabama,2013,2,56752
+1,Alabama,2013,3,55700
+1,Alabama,2013,4,55291
+1,Alabama,2013,5,55039
+1,Alabama,2014,2,58370
+1,Alabama,2014,3,56007
+1,Alabama,2014,4,55479
+1,Alabama,2014,5,55265
+1,Alabama,2015,2,58692
+1,Alabama,2015,3,57891
+1,Alabama,2015,4,55738
+1,Alabama,2015,5,55270
+1,Alabama,2016,2,57608
+1,Alabama,2016,3,58554
+1,Alabama,2016,4,57945
+1,Alabama,2016,5,55798
+1,Alabama,2017,2,55606
+1,Alabama,2017,3,57526
+1,Alabama,2017,4,58541
+1,Alabama,2017,5,57928
+1,Alabama,2018,2,54977
+1,Alabama,2018,3,55346
+1,Alabama,2018,4,57422
+1,Alabama,2018,5,58466
+1,Alabama,2019,2,54912
+1,Alabama,2019,3,54882
+1,Alabama,2019,4,55673
+1,Alabama,2019,5,57817
+1,Alabama,2020,2,53708
+1,Alabama,2020,3,53520
+1,Alabama,2020,4,53607
+1,Alabama,2020,5,54664
+1,Alabama,2021,2,54427
+1,Alabama,2021,3,54102
+1,Alabama,2021,4,54610
+1,Alabama,2021,5,54801
+1,Alabama,2022,2,55473
+1,Alabama,2022,3,54162
+1,Alabama,2022,4,54091
+1,Alabama,2022,5,54833
+12,Florida,2010,2,196620
+12,Florida,2010,3,205650
+12,Florida,2010,4,200682
+12,Florida,2010,5,200738
+12,Florida,2011,2,200381
+12,Florida,2011,3,206732
+12,Florida,2011,4,195625
+12,Florida,2011,5,202733
+12,Florida,2012,2,202517
+12,Florida,2012,3,209027
+12,Florida,2012,4,195358
+12,Florida,2012,5,197412
+12,Florida,2013,2,208256
+12,Florida,2013,3,212806
+12,Florida,2013,4,198411
+12,Florida,2013,5,197995
+12,Florida,2014,2,216358
+12,Florida,2014,3,219757
+12,Florida,2014,4,202424
+12,Florida,2014,5,201817
+12,Florida,2015,2,217768
+12,Florida,2015,3,224594
+12,Florida,2015,4,215435
+12,Florida,2015,5,206157
+12,Florida,2016,2,213265
+12,Florida,2016,3,232380
+12,Florida,2016,4,212596
+12,Florida,2016,5,217601
+12,Florida,2017,2,207651
+12,Florida,2017,3,226385
+12,Florida,2017,4,220550
+12,Florida,2017,5,215826
+12,Florida,2018,2,209155
+12,Florida,2018,3,220994
+12,Florida,2018,4,214698
+12,Florida,2018,5,223379
+12,Florida,2019,2,208781
+12,Florida,2019,3,221801
+12,Florida,2019,4,209751
+12,Florida,2019,5,217880
+12,Florida,2020,2,202129
+12,Florida,2020,3,206583
+12,Florida,2020,4,215059
+12,Florida,2020,5,208148
+12,Florida,2021,2,204830
+12,Florida,2021,3,213188
+12,Florida,2021,4,203290
+12,Florida,2021,5,218223
+12,Florida,2022,2,206611
+12,Florida,2022,3,224285
+12,Florida,2022,4,201480
+12,Florida,2022,5,209507
+21,Kentucky,2010,2,50855
+21,Kentucky,2010,3,51279
+21,Kentucky,2010,4,51189
+21,Kentucky,2010,5,50980
+21,Kentucky,2011,2,51219
+21,Kentucky,2011,3,51280
+21,Kentucky,2011,4,49846
+21,Kentucky,2011,5,51277
+21,Kentucky,2012,2,51296
+21,Kentucky,2012,3,51215
+21,Kentucky,2012,4,50583
+21,Kentucky,2012,5,49999
+21,Kentucky,2013,2,52364
+21,Kentucky,2013,3,50842
+21,Kentucky,2013,4,50575
+21,Kentucky,2013,5,50584
+21,Kentucky,2014,2,53439
+21,Kentucky,2014,3,51771
+21,Kentucky,2014,4,50300
+21,Kentucky,2014,5,50433
+21,Kentucky,2015,2,52609
+21,Kentucky,2015,3,52853
+21,Kentucky,2015,4,51339
+21,Kentucky,2015,5,50218
+21,Kentucky,2016,2,51602
+21,Kentucky,2016,3,52291
+21,Kentucky,2016,4,52487
+21,Kentucky,2016,5,51290
+21,Kentucky,2017,2,49479
+21,Kentucky,2017,3,51350
+21,Kentucky,2017,4,52328
+21,Kentucky,2017,5,52669
+21,Kentucky,2018,2,48846
+21,Kentucky,2018,3,49100
+21,Kentucky,2018,4,51309
+21,Kentucky,2018,5,52254
+21,Kentucky,2019,2,45919
+21,Kentucky,2019,3,49504
+21,Kentucky,2019,4,49841
+21,Kentucky,2019,5,52146
+21,Kentucky,2020,2,48196
+21,Kentucky,2020,3,43885
+21,Kentucky,2020,4,47539
+21,Kentucky,2020,5,48330
+21,Kentucky,2021,2,47051
+21,Kentucky,2021,3,47140
+21,Kentucky,2021,4,43532
+21,Kentucky,2021,5,47163
+21,Kentucky,2022,2,46851
+21,Kentucky,2022,3,47459
+21,Kentucky,2022,4,47712
+21,Kentucky,2022,5,44331
+25,Massachusetts,2010,2,70772
+25,Massachusetts,2010,3,70286
+25,Massachusetts,2010,4,71115
+25,Massachusetts,2010,5,71367
+25,Massachusetts,2011,2,70561
+25,Massachusetts,2011,3,70826
+25,Massachusetts,2011,4,70404
+25,Massachusetts,2011,5,71355
+25,Massachusetts,2012,2,69549
+25,Massachusetts,2012,3,70673
+25,Massachusetts,2012,4,70952
+25,Massachusetts,2012,5,70826
+25,Massachusetts,2013,2,70323
+25,Massachusetts,2013,3,69700
+25,Massachusetts,2013,4,70862
+25,Massachusetts,2013,5,71179
+25,Massachusetts,2014,2,71669
+25,Massachusetts,2014,3,70470
+25,Massachusetts,2014,4,69922
+25,Massachusetts,2014,5,71175
+25,Massachusetts,2015,2,71522
+25,Massachusetts,2015,3,71708
+25,Massachusetts,2015,4,70478
+25,Massachusetts,2015,5,70272
+25,Massachusetts,2016,2,69822
+25,Massachusetts,2016,3,71806
+25,Massachusetts,2016,4,72053
+25,Massachusetts,2016,5,70884
+25,Massachusetts,2017,2,68249
+25,Massachusetts,2017,3,70066
+25,Massachusetts,2017,4,72164
+25,Massachusetts,2017,5,72487
+25,Massachusetts,2018,2,68195
+25,Massachusetts,2018,3,68641
+25,Massachusetts,2018,4,70375
+25,Massachusetts,2018,5,72583
+25,Massachusetts,2019,2,67679
+25,Massachusetts,2019,3,68613
+25,Massachusetts,2019,4,68932
+25,Massachusetts,2019,5,70637
+25,Massachusetts,2020,2,65329
+25,Massachusetts,2020,3,65809
+25,Massachusetts,2020,4,67009
+25,Massachusetts,2020,5,67520
+25,Massachusetts,2021,2,64073
+25,Massachusetts,2021,3,65481
+25,Massachusetts,2021,4,65789
+25,Massachusetts,2021,5,66972
+25,Massachusetts,2022,2,63966
+25,Massachusetts,2022,3,65083
+25,Massachusetts,2022,4,66360
+25,Massachusetts,2022,5,66453
+28,Mississippi,2010,2,37548
+28,Mississippi,2010,3,38097
+28,Mississippi,2010,4,38225
+28,Mississippi,2010,5,38922
+28,Mississippi,2011,2,38456
+28,Mississippi,2011,3,37067
+28,Mississippi,2011,4,37715
+28,Mississippi,2011,5,37983
+28,Mississippi,2012,2,38001
+28,Mississippi,2012,3,37735
+28,Mississippi,2012,4,36663
+28,Mississippi,2012,5,37336
+28,Mississippi,2013,2,39096
+28,Mississippi,2013,3,37301
+28,Mississippi,2013,4,36959
+28,Mississippi,2013,5,36118
+28,Mississippi,2014,2,41014
+28,Mississippi,2014,3,38084
+28,Mississippi,2014,4,36620
+28,Mississippi,2014,5,36471
+28,Mississippi,2015,2,40341
+28,Mississippi,2015,3,40845
+28,Mississippi,2015,4,36092
+28,Mississippi,2015,5,36150
+28,Mississippi,2016,2,38922
+28,Mississippi,2016,3,39728
+28,Mississippi,2016,4,39282
+28,Mississippi,2016,5,35963
+28,Mississippi,2017,2,36409
+28,Mississippi,2017,3,37952
+28,Mississippi,2017,4,38880
+28,Mississippi,2017,5,38842
+28,Mississippi,2018,2,34916
+28,Mississippi,2018,3,35549
+28,Mississippi,2018,4,37272
+28,Mississippi,2018,5,38493
+28,Mississippi,2019,2,34540
+28,Mississippi,2019,3,35629
+28,Mississippi,2019,4,33046
+28,Mississippi,2019,5,36909
+28,Mississippi,2020,2,32310
+28,Mississippi,2020,3,32219
+28,Mississippi,2020,4,33648
+28,Mississippi,2020,5,31640
+28,Mississippi,2021,2,31508
+28,Mississippi,2021,3,31436
+28,Mississippi,2021,4,32076
+28,Mississippi,2021,5,33162
+28,Mississippi,2022,2,32113
+28,Mississippi,2022,3,32183
+28,Mississippi,2022,4,29856
+28,Mississippi,2022,5,31986
+37,North Carolina,2010,2,117097
+37,North Carolina,2010,3,117730
+37,North Carolina,2010,4,118602
+37,North Carolina,2010,5,117150
+37,North Carolina,2011,2,107000
+37,North Carolina,2011,3,116609
+37,North Carolina,2011,4,115937
+37,North Carolina,2011,5,118136
+37,North Carolina,2012,2,116691
+37,North Carolina,2012,3,107832
+37,North Carolina,2012,4,116264
+37,North Carolina,2012,5,116351
+37,North Carolina,2013,2,119088
+37,North Carolina,2013,3,115962
+37,North Carolina,2013,4,108034
+37,North Carolina,2013,5,116515
+37,North Carolina,2014,2,122064
+37,North Carolina,2014,3,118227
+37,North Carolina,2014,4,115539
+37,North Carolina,2014,5,108293
+37,North Carolina,2015,2,122451
+37,North Carolina,2015,3,121969
+37,North Carolina,2015,4,118617
+37,North Carolina,2015,5,116032
+37,North Carolina,2016,2,120924
+37,North Carolina,2016,3,122483
+37,North Carolina,2016,4,122411
+37,North Carolina,2016,5,119305
+37,North Carolina,2017,2,117037
+37,North Carolina,2017,3,121228
+37,North Carolina,2017,4,122866
+37,North Carolina,2017,5,122997
+37,North Carolina,2018,2,115091
+37,North Carolina,2018,3,117072
+37,North Carolina,2018,4,121544
+37,North Carolina,2018,5,123285
+37,North Carolina,2019,2,115699
+37,North Carolina,2019,3,115821
+37,North Carolina,2019,4,117950
+37,North Carolina,2019,5,122407
+37,North Carolina,2020,2,111465
+37,North Carolina,2020,3,112193
+37,North Carolina,2020,4,112864
+37,North Carolina,2020,5,115380
+37,North Carolina,2021,2,111821
+37,North Carolina,2021,3,112405
+37,North Carolina,2021,4,112919
+37,North Carolina,2021,5,113726
+37,North Carolina,2022,2,110592
+37,North Carolina,2022,3,113114
+37,North Carolina,2022,4,114078
+37,North Carolina,2022,5,114790
+47,Tennessee,2010,2,74785
+47,Tennessee,2010,3,74793
+47,Tennessee,2010,4,75479
+47,Tennessee,2010,5,75052
+47,Tennessee,2011,2,75117
+47,Tennessee,2011,3,74652
+47,Tennessee,2011,4,74566
+47,Tennessee,2011,5,75216
+47,Tennessee,2012,2,75716
+47,Tennessee,2012,3,74934
+47,Tennessee,2012,4,74425
+47,Tennessee,2012,5,74311
+47,Tennessee,2013,2,77373
+47,Tennessee,2013,3,75382
+47,Tennessee,2013,4,74401
+47,Tennessee,2013,5,74124
+47,Tennessee,2014,2,78562
+47,Tennessee,2014,3,77117
+47,Tennessee,2014,4,75248
+47,Tennessee,2014,5,74215
+47,Tennessee,2015,2,77455
+47,Tennessee,2015,3,78493
+47,Tennessee,2015,4,76889
+47,Tennessee,2015,5,74865
+47,Tennessee,2016,2,74699
+47,Tennessee,2016,3,77792
+47,Tennessee,2016,4,78472
+47,Tennessee,2016,5,77105
+47,Tennessee,2017,2,74145
+47,Tennessee,2017,3,74844
+47,Tennessee,2017,4,78085
+47,Tennessee,2017,5,78681
+47,Tennessee,2018,2,74220
+47,Tennessee,2018,3,74242
+47,Tennessee,2018,4,75173
+47,Tennessee,2018,5,78077
+47,Tennessee,2019,2,75494
+47,Tennessee,2019,3,75020
+47,Tennessee,2019,4,75065
+47,Tennessee,2019,5,75633
+47,Tennessee,2020,2,73134
+47,Tennessee,2020,3,72986
+47,Tennessee,2020,4,72930
+47,Tennessee,2020,5,72768
+47,Tennessee,2021,2,73837
+47,Tennessee,2021,3,73991
+47,Tennessee,2021,4,73940
+47,Tennessee,2021,5,73430
+47,Tennessee,2022,2,73606
+47,Tennessee,2022,3,74764
+47,Tennessee,2022,4,75294
+47,Tennessee,2022,5,74830
+51,Virginia,2010,2,93687
+51,Virginia,2010,3,93328
+51,Virginia,2010,4,93965
+51,Virginia,2010,5,94182
+51,Virginia,2011,2,95322
+51,Virginia,2011,3,93829
+51,Virginia,2011,4,93770
+51,Virginia,2011,5,94316
+51,Virginia,2012,2,95231
+51,Virginia,2012,3,95405
+51,Virginia,2012,4,94005
+51,Virginia,2012,5,93941
+51,Virginia,2013,2,97162
+51,Virginia,2013,3,95384
+51,Virginia,2013,4,95625
+51,Virginia,2013,5,93994
+51,Virginia,2014,2,99443
+51,Virginia,2014,3,97046
+51,Virginia,2014,4,95200
+51,Virginia,2014,5,95645
+51,Virginia,2015,2,98697
+51,Virginia,2015,3,99241
+51,Virginia,2015,4,96851
+51,Virginia,2015,5,95386
+51,Virginia,2016,2,96570
+51,Virginia,2016,3,99021
+51,Virginia,2016,4,99258
+51,Virginia,2016,5,97164
+51,Virginia,2017,2,94166
+51,Virginia,2017,3,96946
+51,Virginia,2017,4,99305
+51,Virginia,2017,5,99548
+51,Virginia,2018,2,94174
+51,Virginia,2018,3,94440
+51,Virginia,2018,4,96858
+51,Virginia,2018,5,99590
+51,Virginia,2019,2,94797
+51,Virginia,2019,3,94681
+51,Virginia,2019,4,95341
+51,Virginia,2019,5,97617
+51,Virginia,2020,2,89877
+51,Virginia,2020,3,91029
+51,Virginia,2020,4,91834
+51,Virginia,2020,5,92706
+51,Virginia,2021,2,89157
+51,Virginia,2021,3,89710
+51,Virginia,2021,4,90374
+51,Virginia,2021,5,90352
+51,Virginia,2022,2,89370
+51,Virginia,2022,3,91043
+51,Virginia,2022,4,91594
+51,Virginia,2022,5,92475
